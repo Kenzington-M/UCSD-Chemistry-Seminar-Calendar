@@ -89,6 +89,16 @@
     "uid": "4b3c4c1bd6dda06c@ucsd-chem-seminars",
     "updated": "20261030T183813Z"
   },
+  "4b5fcd2096517efc@ucsd-chem-seminars": {
+    "host": "Professor Haiwang Yong",
+    "location": "NSB Auditorium 1205",
+    "speaker": "Professor Kelly Gaffney",
+    "start": "2027-06-01T11:00:00-07:00",
+    "title": "tba",
+    "type": "Physical Chemistry,Theoretical & Computational Chemistry",
+    "uid": "4b5fcd2096517efc@ucsd-chem-seminars",
+    "updated": "20261208T025928Z"
+  },
   "4fdc1772db9f685a@ucsd-chem-seminars": {
     "host": "Professor Shaowei Li",
     "location": "NSB Auditorium 1205",
@@ -228,16 +238,6 @@
     "type": "Theoretical & Computational Chemistry",
     "uid": "8ae64e71635f11dd@ucsd-chem-seminars",
     "updated": "20261016T135139Z"
-  },
-  "937bb241ef34b893@ucsd-chem-seminars": {
-    "host": "Professor Haiwang Yong",
-    "location": "NSB Auditorium 1205",
-    "speaker": "Professor Kelly Gaffney",
-    "start": "2027-05-25T11:00:00-07:00",
-    "title": "tba",
-    "type": "Physical Chemistry,Theoretical & Computational Chemistry",
-    "uid": "937bb241ef34b893@ucsd-chem-seminars",
-    "updated": "20261124T005333Z"
   },
   "940de5a09a1dfa36@ucsd-chem-seminars": {
     "host": "Chemistry Department",
